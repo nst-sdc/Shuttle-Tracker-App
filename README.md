@@ -12,7 +12,7 @@ The goal is to create a modern, real-time shuttle tracking application for a cam
 **Bus Drivers:** App automates location logging using geofencing.
 
 ## Features
-- User role-based authentication (Students: email/password + Google sign-in; Drivers: admin-created accounts)
+- User role based authentication (Students: email/password + Google sign-in; Drivers: admin-created accounts)
 
 - Student Dashboard with interactive "Live Route Card" showing personalized ETAs, bus capacity, and visual timeline
 - Driver Dashboard automating bus progress tracking using geofencing with minimal manual input
